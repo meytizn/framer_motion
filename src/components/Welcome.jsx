@@ -18,9 +18,9 @@ const Welcome = () => {
                     key="welcome"
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
-                    exit={{ y: "100vw" }}
+                    exit={{ opacity:0 }}
                     transition={{ duration: 0.8, ease: "easeInOut" }}
-                    className="z-20 fixed inset-0 flex items-center justify-center bg-red-400"
+                    className="z-20 fixed inset-0 flex items-center justify-center bg-blue-400"
                 >
                     <motion.h1>
                         welcome to show welcome presence or exit with logic page
